@@ -4,26 +4,26 @@
 
 | Тип (`--type`) | Камера | Данные |
 |---|---|---|
-| [`cannon`](Камера-Canon) | Canon DSLR через gphoto2 | JPEG |
-| [`sptt`](Камера-SPTT) | CSDU-429/423, CSDU-285C по USB | FITS |
-| [`infra`](Камера-Infra) | Tanho SW1300 SWIR | TIFF, PNG или FITS |
-| [`sentry`](Камера-Sentry) | Princeton CCD через демон `imagerd_rt` | FITS |
-| [`asi`](Камера-ASI) | всенебный имиджер: Princeton PIXIS (PICAM) и колесо фильтров | FITS |
-| [`japan`](Камера-Japan) | всенебный имиджер: Hamamatsu (DCAM-API) и колесо фильтров | FITS |
+| [`cannon`](Camera-Canon.md) | Canon DSLR через gphoto2 | JPEG |
+| [`sptt`](Camera-SPTT.md) | CSDU-429/423, CSDU-285C по USB | FITS |
+| [`infra`](Camera-Infra.md) | Tanho SW1300 SWIR | TIFF, PNG или FITS |
+| [`sentry`](Camera-Sentry.md) | Princeton CCD через демон `imagerd_rt` | FITS |
+| [`asi`](Camera-ASI.md) | всенебный имиджер: Princeton PIXIS (PICAM) и колесо фильтров | FITS |
+| [`japan`](Camera-Japan.md) | всенебный имиджер: Hamamatsu (DCAM-API) и колесо фильтров | FITS |
 
 Отдельные программы:
 
-- [`monitor_app.py`](Монитор) — состояние всех камер плитками;
-- [`viewer_app.py`](Просмотрщик-кадров) — просмотр любого снятого кадра;
-- [`focus_app.py`](Настройка-резкости) — живой поток и настройка резкости;
-- [`setup_app.py`](Мастер-настройки) — мастер настройки;
-- [`sentinel.py`](Оповещения) — сторож: шлёт письма об отказах и замечает падение основной программы.
+- [`monitor_app.py`](Monitor.md) — состояние всех камер плитками;
+- [`viewer_app.py`](Viewer.md) — просмотр любого снятого кадра;
+- [`focus_app.py`](Focus.md) — живой поток и настройка резкости;
+- [`setup_app.py`](Setup-Wizard.md) — мастер настройки;
+- [`sentinel.py`](Alerts.md) — сторож: шлёт письма об отказах и замечает падение основной программы.
 
 ## С чего начать
 
 1. [Установить зависимости](Установка) для своей роли машины.
 2. [Заполнить конфигурацию](Мастер-настройки) мастером настройки.
-3. [Запустить камеру](Быстрый-старт) и проверить её в [`focus_app.py`](Настройка-резкости).
+3. [Запустить камеру](Быстрый-старт) и проверить её в [`focus_app.py`](Focus.md).
 4. Для постоянной работы — поставить [службу systemd](Службы-systemd) и указать [адреса для оповещений](Оповещения).
 
 ## Куда смотреть, если…

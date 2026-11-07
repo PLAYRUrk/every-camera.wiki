@@ -66,7 +66,7 @@ export DCAM_LIB=/opt/hamamatsu/dcam/libdcamapi.so
 
 ### cooling
 
-Управление кулером Hamamatsu через DCAM (`SENSORCOOLER`). По умолчанию выключено: камера охлаждается сама. Секция необязательна и по умолчанию в `config.json` отсутствует.
+Управление кулером Hamamatsu через DCAM (`SENSORCOOLER`). По умолчанию выключено: камера охлаждается сама. Значения по умолчанию заданы в программе, в `config.json` секцию можно не писать.
 
 | Ключ | По умолчанию | Описание |
 |---|---|---|
@@ -79,7 +79,7 @@ export DCAM_LIB=/opt/hamamatsu/dcam/libdcamapi.so
 
 - Если температура не успела выйти на уставку, в лог идёт предупреждение, но тёмные кадры начинаются вовремя.
 - В режимах `time` и `--setup` кулер включается при старте и работает до выхода.
-- Возможности модели показывает [`--probe`](Опрос-камеры): строки `SENSORCOOLER`, `SENSORTEMPERATURETARGET`, `SENSORCOOLERSTATUS`.
+- Возможности модели показывает [`--probe`](Probe.md): строки `SENSORCOOLER`, `SENSORTEMPERATURETARGET`, `SENSORCOOLERSTATUS`.
 - Если `SENSORCOOLER` недоступен на запись, выводится предупреждение, и камера продолжает охлаждаться сама.
 
 ### filter_wheel
