@@ -11,7 +11,6 @@
 - [Canon](Камера-Canon)
 - [SPTT](Камера-SPTT)
 - [Infra](Камера-Infra)
-- [Sentry](Камера-Sentry)
 - [ASI](Камера-ASI)
 - [Japan](Камера-Japan)
 
